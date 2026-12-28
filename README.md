@@ -1,3 +1,10 @@
+> [!IMPORTANT]
+> **This repository no longer receives active development or security fixes.**
+>
+> Fork CMS remains open source. You can still use, fork and adapt the code. Your existing sites will keep running, but you are responsible for their security from now on.
+>
+> Active development continues at [sumocoders/forkcms](https://github.com/sumocoders/forkcms), where Sumo Coders maintains its own version. We build that version around our own needs and way of working, so our choices may not fit your project. Please check the differences before you switch.
+
 ![Fork CMS](docs/img/header.jpg)
 
 [![Build Status](https://img.shields.io/github/workflow/status/forkcms/forkcms/run-tests)](https://github.com/forkcms/forkcms/actions?query=workflow%3Arun-tests+branch%3Amaster)
